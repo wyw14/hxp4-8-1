@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>古董钟表维修 - Antique Clock Repair</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <h1>⚙️ 古董钟表维修工坊</h1>
+      <div class="level-info">
+        <span id="levelName">加载中...</span>
+      </div>
+    </header>
+
+    <div class="main-content">
+      <div class="game-panel">
+        <canvas id="gameCanvas" width="700" height="450"></canvas>
+        <div class="speed-display">
+          <div class="speed-item">
+            <span class="label">输入转速</span>
+            <span id="inputSpeed" class="value">-- RPM</span>
+          </div>
+          <div class="speed-item">
+            <span class="label">目标转速</span>
+            <span id="targetSpeed" class="value">-- RPM</span>
+          </div>
+          <div class="speed-item">
+            <span class="label">当前输出</span>
+            <span id="currentOutput" class="value">-- RPM</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <div class="section">
+          <h3>🔧 零件库</h3>
+          <div id="gearInventory" class="gear-inventory"></div>
+        </div>
+
+        <div class="section">
+          <h3>📋 关卡说明</h3>
+          <p id="levelDescription" class="description">加载中...</p>
+        </div>
+
+        <div class="section">
+          <h3>🎮 操作</h3>
+          <div class="controls">
+            <button id="validateBtn" class="btn btn-primary">校验钟表走时</button>
+            <button id="clearBtn" class="btn">清空齿轮</button>
+            <button id="resetBtn" class="btn btn-danger">重置关卡</button>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>🗺️ 关卡选择</h3>
+          <div id="levelSelect" class="level-select"></div>
+        </div>
+
+        <div id="messageBox" class="message-box hidden"></div>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <p>提示：从零件库拖拽齿轮到孔位上，齿轮必须正确啮合时会自动转动</p>
+    </footer>
+  </div>
+
+  <script type="module" src="src/main.ts"></script>
+</body>
+</html>
